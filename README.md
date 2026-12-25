@@ -2,9 +2,9 @@
 
 <div align="center">
 
-### Undergraduate Agentic AI Developer
+### AI & Software Engineering Undergraduate
 
-Enthusiastic undergraduate driven by a passion for AI engineering and full-stack development. I thrive on building real-world applications that leverage cutting-edge technologies, from LLM-based systems to scalable backends. I'm ready to make an impact as an AI Engineer Intern by crafting intelligent, production-ready solutions.
+Passionate about building intelligent applications and solving real-world problems through technology. Interested in AI/ML, LLM-based systems, agentic workflows, and full-stack development. I enjoy turning ideas into practical solutions, combining AI capabilities with solid software engineering principles.
 
 </div>
 
