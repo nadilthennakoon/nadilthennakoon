@@ -10,12 +10,6 @@ Enthusiastic undergraduate driven by a passion for AI engineering and full-stack
 
 ---
 
-### 💻 Tech Stack
-
-![FastAPI](https://img.shields.io/badge/FastAPI-333?style=for-the-badge&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![SpringBoot](https://img.shields.io/badge/SpringBoot-333?style=for-the-badge&logo=springboot&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-333?style=for-the-badge&logo=expressdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-333?style=for-the-badge&logo=langgraph&logoColor=white) ![Google ADK](https://img.shields.io/badge/Google%20ADK-333?style=for-the-badge&logo=adk&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-333?style=for-the-badge&logo=supabase&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-333?style=for-the-badge&logo=pinecone&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=gcp&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
 ### 🌱 Currently
 
 - 📚 Learning: **Diving deeper into LLMOps & AI Evals to enhance my skill set.**
